@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jerson Antonio Rodríguez Blanco · Antonio Blanco | Portafolio</title>
+  <meta name="description" content="Portafolio interactivo de Jerson Antonio Rodríguez Blanco (23 años, Bogotá). Community Manager, Analista de Datos, Editor de Video y Comunicador Social." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar__inner">
+      <a href="#inicio" class="brand">
+        <span class="brand__dot"></span>
+        <span class="brand__name">Antonio <span>Blanco</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#caso">Caso Insignia</a>
+        <a href="#reels">Video</a>
+        <a href="#galeria">Contenido</a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a href="#datos">Datos</a>
+        <a href="#contacto" class="nav__cta">Contacto</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#caso">Caso Insignia</a>
+      <a href="#reels">Video</a>
+      <a href="#galeria">Contenido</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#datos">Datos</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg-dots" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--cobalt" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--coral" aria-hidden="true"></div>
+
+      <div class="wrap hero__grid">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Bogotá, Colombia · 23 años · Disponible</span>
+          </div>
+
+          <p class="hero__eyebrow">PORTAFOLIO 2026 · ESTRATEGIA × DATOS × VIDEO</p>
+
+          <h1 class="hero__title">
+            Jerson Antonio<br />
+            <span class="serif-italic">Rodríguez</span> <span class="accent-cobalt">Blanco</span>
+          </h1>
+
+          <div class="role-cycler" aria-live="polite">
+            <span class="role-cycler__prefix">Rol →</span>
+            <span class="role-cycler__word" id="roleWord">Community Manager</span>
+          </div>
+
+          <p class="hero__lead">
+            Profesional en <strong>Comunicación Social y Periodismo</strong>, en curso de <strong>Especialización en Visual Analytics y Big Data</strong>. Uno la edición de video en múltiples formatos, el contenido para redes y mi perfil como <strong>Analista de Datos</strong> para construir marcas que conectan y se miden con resultados reales.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#caso" class="btn btn--primary">
+              <span>Ver caso insignia</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://wa.me/573197802621?text=Hola%20Antonio%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20hablar%20contigo." target="_blank" rel="noopener" class="btn btn--outline">
+              <span>WhatsApp</span>
+            </a>
+            <button class="btn btn--phone font-poppins" data-copy="3197802621" data-copy-label="Teléfono copiado: 319 780 2621">
+              <span>319 780 2621</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Creative Receipt Card -->
+        <div class="hero__receipt-wrap reveal">
+          <div class="receipt tilt-card" data-tilt="7">
+            <div class="receipt__clip" aria-hidden="true"></div>
+            <div class="receipt__head">
+              <span class="receipt__brand">ANTONIO BLANCO · BOG</span>
+              <span class="receipt__date">EDICIÓN 2026</span>
+            </div>
+            <div class="receipt__title">RESUMEN DE PERFIL</div>
+            <div class="receipt__divider"></div>
+            <ul class="receipt__items">
+              <li data-scroll="#reels"><span>01. Edición de Video</span><strong>HD</strong></li>
+              <li data-scroll="#galeria"><span>02. Contenido para Redes</span><strong>IG / FB</strong></li>
+              <li data-scroll="#caso"><span>03. Community Management</span><strong>LIVE</strong></li>
+              <li data-scroll="#datos"><span>04. Analista de Datos</span><strong>BI / KPI</strong></li>
+              <li data-scroll="#trayectoria"><span>05. Comunicación Social</span><strong>PRO</strong></li>
+            </ul>
+            <div class="receipt__divider"></div>
+            <div class="receipt__total">
+              <span>ENFOQUE</span>
+              <strong>CREATIVIDAD × DATOS</strong>
+            </div>
+            <div class="receipt__meta">
+              <span>Antoniro08@hotmail.com</span>
+              <span class="font-poppins">+57 319 780 2621</span>
+            </div>
+            <div class="receipt__barcode" aria-hidden="true"></div>
+            <div class="receipt__stamp">2026</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Strip -->
+      <div class="wrap kpi-strip reveal">
+        <div class="kpi-item">
+          <span class="kpi-num font-poppins" data-target="40" data-suffix="+">0</span>
+          <span class="kpi-label">Marcas &amp; aliados trabajados</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-num font-poppins" data-target="9" data-suffix="">0</span>
+          <span class="kpi-label">Producciones de video destacadas</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-num font-poppins" data-target="4" data-suffix="">0</span>
+          <span class="kpi-label">Experiencias laborales reales</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-num font-poppins" data-target="2027" data-suffix="">0</span>
+          <span class="kpi-label">Esp. Visual Analytics &amp; Big Data</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND TICKER -->
+    <div class="ticker-strip" aria-label="Marcas y aliados">
+      <div class="ticker-track">
+        <span>Club El Tiempo Vivamos</span><i>✦</i>
+        <span>Burger King</span><i>✦</i>
+        <span>FILBO 2026</span><i>✦</i>
+        <span>Expopet</span><i>✦</i>
+        <span>Synlab</span><i>✦</i>
+        <span>ASICS</span><i>✦</i>
+        <span>Cole Haan</span><i>✦</i>
+        <span>Chevignon</span><i>✦</i>
+        <span>Hotel Movich</span><i>✦</i>
+        <span>Hotel Hyatt</span><i>✦</i>
+        <span>MUBI Fest</span><i>✦</i>
+        <span>Mango</span><i>✦</i>
+        <span>Presto</span><i>✦</i>
+        <span>Casa Ideas</span><i>✦</i>
+        <span>Jumbo &amp; Metro</span><i>✦</i>
+        <span>Club El Tiempo Vivamos</span><i>✦</i>
+        <span>Burger King</span><i>✦</i>
+        <span>FILBO 2026</span><i>✦</i>
+        <span>Expopet</span><i>✦</i>
+        <span>Synlab</span><i>✦</i>
+        <span>ASICS</span><i>✦</i>
+        <span>Cole Haan</span><i>✦</i>
+        <span>Chevignon</span><i>✦</i>
+        <span>Hotel Movich</span><i>✦</i>
+        <span>Hotel Hyatt</span><i>✦</i>
+        <span>MUBI Fest</span><i>✦</i>
+        <span>Mango</span><i>✦</i>
+        <span>Presto</span><i>✦</i>
+        <span>Casa Ideas</span><i>✦</i>
+        <span>Jumbo &amp; Metro</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- FLAGSHIP CASE STUDY -->
+    <section class="section" id="caso">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">01 / CASO DE ESTUDIO INSIGNIA</span>
+            <h2 class="section-title">Club <span class="serif-italic accent-cobalt">EL TIEMPO</span> Vivamos</h2>
+            <p class="section-desc">
+              Gestión integral del programa de fidelización en canales digitales (<strong>Mar 2026 – Actualidad</strong>): planeación, edición de video, piezas para redes, revisión de KPIs en Meta Business Suite y comunicación con comunidad.
+            </p>
+          </div>
+          <div class="client-badge">
+            <img src="assets/img/vivamos-avatar.png" alt="Club El Tiempo Vivamos" />
+            <div>
+              <strong>EL TIEMPO · Vivamos</strong>
+              <small>Community Manager</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-grid reveal">
+          <div class="case-card">
+            <span class="case-card__tag">OBJETIVOS &amp; ROL</span>
+            <h3>Qué gestiono en el Club</h3>
+            <ul class="clean-list">
+              <li>Planeación y desarrollo de contenidos para IG &amp; FB del programa de fidelización.</li>
+              <li>Seguimiento de métricas y KPIs en <strong>Meta Business Suite</strong> para evaluar desempeño.</li>
+              <li>Informes de resultados que respaldan decisiones de comunicación y marketing.</li>
+              <li>Revisión de tendencias y competencia para optimizar formatos y cierres.</li>
+              <li>Gestión cercana de mensajes, comentarios y dudas de los socios.</li>
+            </ul>
+          </div>
+
+          <div class="case-card case-card--accent">
+            <span class="case-card__tag">DECONSTRUCCIÓN NARRATIVA</span>
+            <h3>Estructura que uso en Videos &amp; Carruseles</h3>
+            <div class="story-steps" id="storySteps">
+              <button class="story-step is-active" data-step="0">
+                <strong>01 · Hook (0–3s)</strong>
+                <span>Gancho visual o pregunta directa que detiene el scroll.</span>
+              </button>
+              <button class="story-step" data-step="1">
+                <strong>02 · Desarrollo</strong>
+                <span>Ritmo ágil, cortes limpios y contexto del aliado o evento.</span>
+              </button>
+              <button class="story-step" data-step="2">
+                <strong>03 · Valor claro</strong>
+                <span>Beneficio concreto del Club explicado sin rodeos.</span>
+              </button>
+              <button class="story-step" data-step="3">
+                <strong>04 · CTA + Medición</strong>
+                <span>Llamado a la acción medible con KPIs en Meta Business Suite.</span>
+              </button>
+            </div>
+            <div class="story-preview" id="storyPreview">
+              <span class="story-preview__label">EJEMPLO REAL:</span>
+              <p id="storyExample">En <strong>FILBO · Corferias 2026</strong> el clip abre directo en campo con gráfica flotante para ubicar al socio en los primeros 2 segundos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER DIVIDER -->
+    <div class="ticker-divider ticker-divider--cobalt" aria-hidden="true">
+      <div class="ticker-divider__track">
+        <span>Edición de Video</span><b>✦</b><span>Multi-Formato</span><b>✦</b><span>Premiere Pro</span><b>✦</b><span>Cobertura en Vivo</span><b>✦</b>
+        <span>Edición de Video</span><b>✦</b><span>Multi-Formato</span><b>✦</b><span>Premiere Pro</span><b>✦</b><span>Cobertura en Vivo</span><b>✦</b>
+        <span>Edición de Video</span><b>✦</b><span>Multi-Formato</span><b>✦</b><span>Premiere Pro</span><b>✦</b><span>Cobertura en Vivo</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- VIDEO SECTION -->
+    <section class="section section--alt" id="reels">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">02 / SALA DE EDICIÓN INTERACTIVA</span>
+            <h2 class="section-title">Edición de <span class="accent-coral">Video</span> &amp; Producción</h2>
+            <p class="section-desc">
+              Edición adaptable a <strong>cualquier formato y plataforma</strong> (horizontal, cuadrado o vertical). Haz clic en cualquier pieza para reproducirla en el visor tipo cine.
+            </p>
+          </div>
+          <div class="timeline-badge">
+            <span class="rec-dot"></span>
+            <span>9 VIDEOS REALES · MULTI-FORMATO</span>
+          </div>
+        </div>
+
+        <div class="reels-grid" id="reelsGrid"></div>
+      </div>
+    </section>
+
+    <!-- TICKER DIVIDER TEAL -->
+    <div class="ticker-divider ticker-divider--teal" aria-hidden="true">
+      <div class="ticker-divider__track ticker-divider__track--reverse">
+        <span>Carruseles</span><b>◆</b><span>Posts</span><b>◆</b><span>Stories</span><b>◆</b><span>Contenido Multi-Marca</span><b>◆</b>
+        <span>Carruseles</span><b>◆</b><span>Posts</span><b>◆</b><span>Stories</span><b>◆</b><span>Contenido Multi-Marca</span><b>◆</b>
+        <span>Carruseles</span><b>◆</b><span>Posts</span><b>◆</b><span>Stories</span><b>◆</b><span>Contenido Multi-Marca</span><b>◆</b>
+      </div>
+    </div>
+
+    <!-- GALLERY: POSTS, CAROUSELS, STORIES -->
+    <section class="section" id="galeria">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">03 / VITRINA MULTI-ALIADO</span>
+            <h2 class="section-title">Posts, <span class="serif-italic accent-teal">Carruseles</span> &amp; Stories</h2>
+            <p class="section-desc">
+              Explora las piezas de marcas aliadas en gastronomía, moda, salud, cultura, turismo y retail. Filtra por formato o busca una marca en tiempo real.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-controls reveal">
+          <div class="filter-pills" id="filterPills" role="tablist" aria-label="Filtrar trabajos">
+            <button class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">Todo</button>
+            <button class="filter-pill" data-filter="carrusel" role="tab" aria-selected="false">Carruseles (5)</button>
+            <button class="filter-pill" data-filter="post" role="tab" aria-selected="false">Posts (11)</button>
+            <button class="filter-pill" data-filter="story" role="tab" aria-selected="false">Stories (5)</button>
+          </div>
+
+          <div class="search-box">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="gallerySearch" placeholder="Buscar marca (Asics, Pizza, MUBI)..." />
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+        <p class="gallery-empty" id="galleryEmpty" hidden>No hay piezas que coincidan con tu búsqueda.</p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE, EDUCATION & TOOL STACK -->
+    <section class="section section--alt" id="trayectoria">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">04 / TRAYECTORIA &amp; HERRAMIENTAS</span>
+            <h2 class="section-title">Experiencia, <span class="accent-cobalt">Formación</span> &amp; Stack</h2>
+            <p class="section-desc">
+              Información real de mi Hoja de Vida: experiencia en medios, infraestructura pública, gestión de comunidades y formación en datos.
+            </p>
+          </div>
+        </div>
+
+        <div class="career-grid reveal">
+          <div class="timeline">
+            <article class="exp-card is-current">
+              <div class="exp-card__head">
+                <span class="exp-date">MAR 2026 – ACTUALIDAD</span>
+                <span class="exp-now">● ACTUAL</span>
+              </div>
+              <h3>Community Manager</h3>
+              <p class="exp-org">EL TIEMPO · Club EL TIEMPO Vivamos</p>
+              <p class="exp-desc">Planeación y producción de contenido digital, análisis de KPIs en Meta Business Suite, informes de resultados, benchmarking y gestión de comunidad.</p>
+            </article>
+
+            <article class="exp-card">
+              <div class="exp-card__head">
+                <span class="exp-date">OCT 2024 – NOV 2025</span>
+              </div>
+              <h3>Comunicador Social y Apoyo en Maquinaria y Equipos</h3>
+              <p class="exp-org">Solarte Nacional de Construcciones S.A.S. · Sistema TransMilenio</p>
+              <p class="exp-desc">Comunicación interna y externa, boletines, registro fotográfico y audiovisual, gestión documental, reportes y relacionamiento con comunidad e IDU.</p>
+            </article>
+
+            <article class="exp-card">
+              <div class="exp-card__head">
+                <span class="exp-date">JUN 2023 – ENE 2024</span>
+              </div>
+              <h3>Community Manager</h3>
+              <p class="exp-org">Empresa LHS – Equipo GVP</p>
+              <p class="exp-desc">Gestión de redes corporativas, creación de contenido gráfico y audiovisual, programación de publicaciones y actualización de contenido web.</p>
+            </article>
+
+            <article class="exp-card">
+              <div class="exp-card__head">
+                <span class="exp-date">JUN 2022 – MAR 2023</span>
+              </div>
+              <h3>Gestor de Marketing y Mercadeo</h3>
+              <p class="exp-org">Edwin Winner Strength – Chaquetas Rompevientos</p>
+              <p class="exp-desc">Planeación y ejecución de campañas comerciales, producción audiovisual y publicitaria para fortalecer la identidad digital de marca.</p>
+            </article>
+          </div>
+
+          <div class="right-col">
+            <div class="panel-box">
+              <span class="lab-badge">FORMACIÓN ACADÉMICA</span>
+              <ul class="edu-list">
+                <li>
+                  <strong>Especialización en Visual Analytics y Big Data</strong>
+                  <span>Universidad UNINPAHU · En curso (graduación prevista: abril 2027)</span>
+                </li>
+                <li>
+                  <strong>Profesional en Comunicación Social y Periodismo</strong>
+                  <span>Universidad UNINPAHU · 2024</span>
+                </li>
+                <li>
+                  <strong>Tecnólogo en Comunicación Social y Periodismo</strong>
+                  <span>Universidad UNINPAHU · 2022</span>
+                </li>
+              </ul>
+              <div class="edu-extra">
+                <small>COMPLEMENTARIA:</small>
+                <p>Diplomado en Posproducción Avanzada de Imagen Digital (UNINPAHU, 2021) · Técnico en Programación de Software (SENA, 2019) · SST (SENA, 2020).</p>
+              </div>
+            </div>
+
+            <div class="panel-box">
+              <div class="tools-head">
+                <span class="lab-badge">HERRAMIENTAS</span>
+                <div class="tool-filters" id="toolFilters">
+                  <button class="tool-filter is-active" data-tool="all">Todas</button>
+                  <button class="tool-filter" data-tool="data">Datos &amp; BI</button>
+                  <button class="tool-filter" data-tool="creative">Video &amp; Contenido</button>
+                </div>
+              </div>
+              <div class="tools-cloud" id="toolsCloud"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE DATA LAB -->
+    <section class="section" id="datos">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">05 / ANALISTA DE DATOS × COMUNICACIÓN</span>
+            <h2 class="section-title">No solo creo contenido: <span class="accent-teal">mido por qué funciona</span></h2>
+            <p class="section-desc">
+              Explora cómo integro <strong>Comunicación Social</strong> + mi perfil como <strong>Analista de Datos</strong> (Visual Analytics y Big Data) en cada etapa del proceso.
+            </p>
+          </div>
+        </div>
+
+        <div class="lab-grid reveal">
+          <div class="lab-tabs" id="labTabs" role="tablist">
+            <button class="lab-tab is-active" data-phase="0" role="tab">
+              <span class="lab-tab__num">01</span>
+              <div><strong>Investigación &amp; Competencia</strong><small>Audiencias · Tendencias</small></div>
+            </button>
+            <button class="lab-tab" data-phase="1" role="tab">
+              <span class="lab-tab__num">02</span>
+              <div><strong>Estrategia &amp; Guión</strong><small>Hooks · Parrilla semanal</small></div>
+            </button>
+            <button class="lab-tab" data-phase="2" role="tab">
+              <span class="lab-tab__num">03</span>
+              <div><strong>Producción &amp; Posproducción</strong><small>Edición multi-formato · Contenido</small></div>
+            </button>
+            <button class="lab-tab" data-phase="3" role="tab">
+              <span class="lab-tab__num">04</span>
+              <div><strong>KPIs, Dashboards &amp; Optimización</strong><small>GA4 · Power BI · Tableau · SQL</small></div>
+            </button>
+          </div>
+
+          <div class="lab-panel">
+            <div class="lab-panel__info">
+              <span class="lab-badge" id="labBadge">FASE 01</span>
+              <h3 id="labTitle"></h3>
+              <p id="labDesc"></p>
+              <ul class="clean-list" id="labList"></ul>
+            </div>
+            <div class="lab-panel__viz">
+              <div class="viz-title">Peso de competencias en esta fase</div>
+              <div class="bars-viz" id="barsViz"></div>
+              <p class="viz-note">Visualización ilustrativa del flujo creativo-analítico.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT (dark editorial contrast band) -->
+    <section class="section section--alt" id="contacto">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <div class="contact-left">
+            <span class="section-kicker section-kicker--light">06 / HABLEMOS</span>
+            <h2 class="contact-title">¿Creamos algo <span class="serif-italic">memorable</span> juntos?</h2>
+            <p class="contact-desc">
+              Elige el frente que necesitas y te llevo directo a WhatsApp con un mensaje listo para iniciar la conversación.
+            </p>
+            <div class="service-picker" id="servicePicker">
+              <button class="service-chip is-active" data-service="un rol o proyecto integral (CM + Video + Contenido + Datos)">Todo en 1</button>
+              <button class="service-chip" data-service="Community Management">Community Management</button>
+              <button class="service-chip" data-service="Edición de Video">Edición de Video</button>
+              <button class="service-chip" data-service="Contenido para redes y carruseles">Contenido para redes</button>
+              <button class="service-chip" data-service="Analítica de Datos / Power BI">Analista de Datos</button>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <div class="contact-identity">
+              <strong>Jerson Antonio Rodríguez Blanco</strong>
+              <span>23 años · Bogotá, Colombia</span>
+            </div>
+
+            <a class="contact-phone font-poppins" href="tel:+573197802621">+57 319 780 2621</a>
+            <div class="contact-secondary">
+              <span class="font-poppins">Alt: 314 435 9281</span>
+              <span>•</span>
+              <a href="mailto:Antoniro08@hotmail.com">Antoniro08@hotmail.com</a>
+            </div>
+
+            <div class="contact-actions">
+              <a id="whatsappCta" href="https://wa.me/573197802621?text=Hola%20Antonio%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20conversar." target="_blank" rel="noopener" class="btn btn--coral btn--full">
+                <span>Escribir por WhatsApp</span>
+              </a>
+              <div class="contact-row-btns">
+                <button class="btn btn--glass-dark" data-copy="3197802621" data-copy-label="Teléfono copiado: 319 780 2621">Copiar tel</button>
+                <button class="btn btn--glass-dark" data-copy="Antoniro08@hotmail.com" data-copy-label="Correo copiado: Antoniro08@hotmail.com">Copiar correo</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 <strong>Antonio Blanco</strong> · Jerson Antonio Rodríguez Blanco</span>
+      <span>Bogotá, Colombia · Antoniro08@hotmail.com</span>
+    </div>
+  </footer>
+
+  <!-- VIDEO CINEMA MODAL -->
+  <div class="modal" id="videoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Reproductor de video">
+    <div class="modal__backdrop" data-close-modal="videoModal"></div>
+    <div class="modal__dialog modal__dialog--video">
+      <button class="modal__close" data-close-modal="videoModal" aria-label="Cerrar">✕</button>
+      <div class="video-player-wrap">
+        <video id="modalVideo" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="video-meta">
+        <span class="lab-badge lab-badge--dark" id="videoTag">VIDEO</span>
+        <h3 id="videoTitle"></h3>
+        <p id="videoDesc"></p>
+        <div class="video-tags" id="videoTags"></div>
+        <div class="modal-nav">
+          <button class="btn btn--ghost-dark" id="prevVideo">← Anterior</button>
+          <span class="modal-counter" id="videoCounter">1 / 9</span>
+          <button class="btn btn--ghost-dark" id="nextVideo">Siguiente →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY LIGHTBOX MODAL -->
+  <div class="modal" id="galleryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visor de piezas">
+    <div class="modal__backdrop" data-close-modal="galleryModal"></div>
+    <div class="modal__dialog modal__dialog--gallery">
+      <button class="modal__close" data-close-modal="galleryModal" aria-label="Cerrar">✕</button>
+      <div class="lightbox-stage">
+        <button class="lightbox-arrow lightbox-arrow--prev" id="prevSlide" aria-label="Anterior">‹</button>
+        <img id="lightboxImg" src="" alt="" />
+        <button class="lightbox-arrow lightbox-arrow--next" id="nextSlide" aria-label="Siguiente">›</button>
+      </div>
+      <div class="lightbox-info">
+        <span class="lab-badge lab-badge--dark" id="lightboxTag">PIEZA</span>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+        <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+        <span class="modal-counter" id="lightboxCounter"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+{
+  "images": [
+    {
+      "src": "ASICS POST.png",
+      "file": "asics-post.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "BURGUER KING POST.png",
+      "file": "burguer-king-post.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "CASA IDA POST.png",
+      "file": "casa-ida-post.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "CASA IDEAS POST.png",
+      "file": "casa-ideas-post.jpg",
+      "w": 675,
+      "h": 1200
+    },
+    {
+      "src": "CHEVIGNON.png",
+      "file": "chevignon.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "CHUCK E CHEESE POST.png",
+      "file": "chuck-e-cheese-post.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "COLE HAAN .png",
+      "file": "cole-haan.jpg",
+      "w": 675,
+      "h": 1200
+    },
+    {
+      "src": "HOTEL MOVICHH.png",
+      "file": "hotel-movichh.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "JUMBO EXITO POST.png",
+      "file": "jumbo-exito-post.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "JUMBO Y METRO POST.png",
+      "file": "jumbo-y-metro-post.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "MANGO HISTORYS.png",
+      "file": "mango-historys.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "PARQUES COLOMBIA.png",
+      "file": "parques-colombia.jpg",
+      "w": 675,
+      "h": 1200
+    },
+    {
+      "src": "POST ARCHIES.png",
+      "file": "post-archies.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "POST BUSQ.png",
+      "file": "post-busq.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "PRESTO HISTORI.png",
+      "file": "presto-histori.jpg",
+      "w": 675,
+      "h": 1200
+    },
+    {
+      "src": "bellapiel 2.png",
+      "file": "bellapiel-2.jpg",
+      "w": 675,
+      "h": 1200
+    },
+    {
+      "src": "vivamos_avatar.png",
+      "file": "vivamos-avatar.png",
+      "w": 400,
+      "h": 400
+    }
+  ],
+  "carousels": [
+    {
+      "src": "CARRUSEL EDDI BAUER.png",
+      "file": "car-carrusel-eddi-bauer.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "CARRUSEL INICIAL.png",
+      "file": "car-carrusel-inicial.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "CARRUSEL ZAPHIR.png",
+      "file": "car-carrusel-zaphir.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "CARUSSEL NAF NAFF.png",
+      "file": "car-carussel-naf-naff.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "CIERRE.png",
+      "file": "car-cierre.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Carrussel vivant.png",
+      "file": "car-carrussel-vivant.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Cobarde.png",
+      "file": "car-cobarde.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Copia de PORTADA SLIDE 1.png",
+      "file": "car-copia-de-portada-slide-1.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Copia de PORTADA.png",
+      "file": "car-copia-de-portada.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Copia de SLIDE 5.png",
+      "file": "car-copia-de-slide-5.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Copia de SLIDE 6.png",
+      "file": "car-copia-de-slide-6.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Copia de SLIDE 7.png",
+      "file": "car-copia-de-slide-7.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Copia de SLIDE 8.png",
+      "file": "car-copia-de-slide-8.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Copia de Slide 1.png",
+      "file": "car-copia-de-slide-1.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Copia de Slide 2.png",
+      "file": "car-copia-de-slide-2.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Copia de Slide 3.png",
+      "file": "car-copia-de-slide-3.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Copia de slide 4.png",
+      "file": "car-copia-de-slide-4.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Fatherland.png",
+      "file": "car-fatherland.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "PORTADA.png",
+      "file": "car-portada.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "Rose.png",
+      "file": "car-rose.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "slide 1.png",
+      "file": "car-slide-1.jpg",
+      "w": 960,
+      "h": 1200
+    },
+    {
+      "src": "slide 2.png",
+      "file": "car-slide-2.jpg",
+      "w": 960,
+      "h": 1200
+    }
+  ],
+  "videos": [
+    {
+      "src": "Burguer king V1.mp4",
+      "poster": "burguer-king-v1.jpg",
+      "w": 540,
+      "h": 960,
+      "size_mb": 165.8
+    },
+    {
+      "src": "FILBO COORFERIAS.mp4",
+      "poster": "filbo-coorferias.jpg",
+      "w": 540,
+      "h": 960,
+      "size_mb": 413.3
+    },
+    {
+      "src": "JEFE REGAÑO V.5.mp4",
+      "poster": "jefe-regano-v-5.jpg",
+      "w": 540,
+      "h": 960,
+      "size_mb": 688.7
+    },
+    {
+      "src": "SYNLAB DIABETES 2.mp4",
+      "poster": "synlab-diabetes-2.jpg",
+      "w": 540,
+      "h": 960,
+      "size_mb": 115.4
+    },
+    {
+      "src": "VIDEO BENEFICIARIOS.mp4",
+      "poster": "video-beneficiarios.jpg",
+      "w": 540,
+      "h": 960,
+      "size_mb": 184.4
+    },
+    {
+      "src": "VIDEO DOBLE PARA SUBIR .mp4",
+      "poster": "video-doble-para-subir.jpg",
+      "w": 540,
+      "h": 960,
+      "size_mb": 78.8
+    },
+    {
+      "src": "VIDEO SYNLAB V.2.mp4",
+      "poster": "video-synlab-v-2.jpg",
+      "w": 540,
+      "h": 960,
+      "size_mb": 85.9
+    },
+    {
+      "src": "Video Mistral  V.2.mp4",
+      "poster": "video-mistral-v-2.jpg",
+      "w": 540,
+      "h": 960,
+      "size_mb": 79.6
+    },
+    {
+      "src": "expopet Video V.1.mp4",
+      "poster": "expopet-video-v-1.jpg",
+      "w": 540,
+      "h": 960,
+      "size_mb": 252.5
+    }
+  ]
+}
